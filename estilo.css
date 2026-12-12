@@ -159,3 +159,15 @@ footer a{color:var(--muted)}
 .priv b{color:var(--text)}
 .priv a{color:var(--red2);text-decoration:underline}
 .priv-sum{font-size:1.06rem}
+
+/* TELAS */
+.phone .shot{display:block;width:100%;height:auto;border-radius:32px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,300px));gap:24px;margin-top:40px}
+.shots.two{grid-template-columns:repeat(2,minmax(0,260px));margin-top:0;justify-content:center}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.shots figcaption{color:var(--muted);font-size:.9rem;margin-top:12px;text-align:center}
+.card .more{display:inline-block;margin-top:12px;color:var(--red2);font-weight:700;font-size:.92rem;text-decoration:none}
+.card .more:hover{text-decoration:underline}
+@media(max-width:820px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots.two{margin-top:8px}}
+@media(max-width:480px){.shots:not(.two){grid-template-columns:minmax(0,280px);justify-content:center}}
